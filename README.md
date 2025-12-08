@@ -57,7 +57,4 @@ java Main
 - **Core Classes**: `GlobalStore`, `AuthenticationService`, `ApplicationStartup`, `FMSLogin`, `Main`
 
 ## Contributors
-- Errol Matthew
-- James Ethan
-- Dianna
-- Angelo
+- Errol Matthew Cudala
